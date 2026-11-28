@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b12,50:17152b,100:090b12&height=190&section=header&text=Kushagra%20Gupta&fontSize=46&fontColor=EDEBFF&fontAlignY=39&desc=STUDENT%20DEVELOPER%20%20%E2%80%A2%20%20UI%2FUX%20%20%E2%80%A2%20%20IoT&descSize=14&descColor=B8B3D9&descAlignY=67" width="100%" alt="Kushagra Gupta profile banner" />
+<img src="./assets/profile-banner.png" width="100%" alt="Black-and-white retro pixel-art banner" />
 
 <br/>
 
